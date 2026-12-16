@@ -1,0 +1,11 @@
+# Zugangsdaten
+secrets.yaml
+
+# Build-Artefakte und lokale Umgebung
+.esphome/
+.venv/
+__pycache__/
+.DS_Store
+
+# Alte Arduino-Firmware, nur lokal
+archiv/

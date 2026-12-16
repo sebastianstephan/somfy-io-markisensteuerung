@@ -1,0 +1,97 @@
+# Markisensteuerung: Somfy-io-Markise über Home Assistant steuern
+# Wemos D1 mini + HL-52S (2 Relais) + Somfy Izymo Transmitter io (Mode 3)
+# Doku: README.md und docs/
+#
+# Anpassen musst du in der Regel nur die substitutions und die secrets.yaml.
+
+substitutions:
+  # Pins am D1 mini, an denen IN1/IN2 des HL-52S hängen.
+  # Bei meiner Markise ist Somfy-"hoch" (gelb, S2) = ausfahren. Fährt deine
+  # falsch herum, die beiden Pins tauschen.
+  pin_ausfahren: D1
+  pin_einfahren: D2
+  # Fahrzeit von ganz ein bis ganz aus, plus etwas Reserve (gemessen: ca. 40 s)
+  fahrzeit_aus: 42s
+  fahrzeit_ein: 42s
+
+esphome:
+  name: markise
+  friendly_name: Markise
+
+esp8266:
+  board: d1_mini
+
+logger:
+
+api:
+  encryption:
+    key: !secret api_key
+
+ota:
+  - platform: esphome
+    password: !secret ota_password
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  ap:
+    ssid: "Markise-Setup"
+    password: !secret ap_password
+
+captive_portal:
+
+# Die Relais schließen die Izymo-Kontakte (Mode 3: fährt, solange geschlossen).
+# Das HL-52S schaltet bei LOW, daher inverted.
+switch:
+  - platform: gpio
+    id: relais_ausfahren
+    name: "Relais Ausfahren"
+    entity_category: diagnostic
+    disabled_by_default: true
+    pin:
+      number: ${pin_ausfahren}
+      inverted: true
+    restore_mode: ALWAYS_OFF
+    interlock: &interlock [relais_ausfahren, relais_einfahren]
+    interlock_wait_time: 500ms
+
+  - platform: gpio
+    id: relais_einfahren
+    name: "Relais Einfahren"
+    entity_category: diagnostic
+    disabled_by_default: true
+    pin:
+      number: ${pin_einfahren}
+      inverted: true
+    restore_mode: ALWAYS_OFF
+    interlock: *interlock
+    interlock_wait_time: 500ms
+
+cover:
+  - platform: time_based
+    id: markise
+    name: "Markise"
+    device_class: awning
+    # Die Markise kann auch per Fernbedienung bewegt werden, daher Ein- und
+    # Ausfahren immer die volle Fahrzeit ausführen, auch wenn die geschätzte
+    # Position schon passt. Siehe docs/technik.md.
+    manual_control: true
+    assumed_state: true
+    open_action:
+      - switch.turn_on: relais_ausfahren
+    open_duration: ${fahrzeit_aus}
+    close_action:
+      - switch.turn_on: relais_einfahren
+    close_duration: ${fahrzeit_ein}
+    stop_action:
+      - switch.turn_off: relais_ausfahren
+      - switch.turn_off: relais_einfahren
+
+sensor:
+  - platform: wifi_signal
+    name: "WLAN-Signal"
+    update_interval: 60s
+
+button:
+  - platform: restart
+    name: "Neustart"

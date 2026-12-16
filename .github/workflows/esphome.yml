@@ -1,0 +1,31 @@
+name: ESPHome
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: ESPHome installieren
+        run: pip install -r requirements.txt
+
+      - name: Platzhalter-Secrets anlegen
+        run: |
+          cp secrets.example.yaml secrets.yaml
+          sed -i "s|HIER_SCHLUESSEL_EINTRAGEN|$(openssl rand -base64 32)|" secrets.yaml
+
+      - name: Konfiguration prüfen
+        run: esphome config markise.yaml > /dev/null
+
+      - name: Firmware bauen
+        run: esphome compile markise.yaml
