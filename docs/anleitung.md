@@ -56,20 +56,23 @@ Gekoppelt wird mit der vorhandenen Fernbedienung. Stell dich dafür in Sichtweit
 Markise. Stell den Izymo **vorher auf Mode 3** (Schritt 2).
 
 Der Izymo hat zwei Kopplungstasten: **PROG 1** für Kanal S1 (grün) und **PROG 2** für
-Kanal S2 (gelb).
+Kanal S2 (gelb). **Beide Kanäle müssen gekoppelt werden.** Jeder Kanal wird einzeln
+gekoppelt, mit demselben Ablauf.
+
+**Kanal S1:**
 
 1. Auf der Rückseite der Fernbedienung die **PROG**-Taste drücken, bis die Markise kurz
    ruckt (etwa 2 Sekunden). Dann sofort loslassen.
-2. Am Izymo die Taste **PROG 2** kurz drücken.
-3. Die Markise ruckt erneut. Kanal S2 ist gekoppelt.
+2. Am Izymo die Taste **PROG 1** kurz drücken.
+3. Die Markise ruckt erneut. Kanal S1 ist gekoppelt.
 
-Danach beide Richtungen testen (Schritt 7). Reagiert eine Richtung nicht, koppelst du
-zusätzlich **PROG 1** auf dieselbe Weise.
+**Kanal S2:**
 
-> [!NOTE]
-> Bei meinem Aufbau hat die Markise erst reagiert, nachdem ich **PROG 2** gekoppelt hatte.
-> PROG 1 war zu dem Zeitpunkt vermutlich schon gekoppelt. Ob in Mode 3 beide Kanäle
-> gekoppelt sein müssen oder einer reicht, geht aus der Somfy-Anleitung nicht hervor.
+4. Wieder an der Fernbedienung **PROG** drücken, bis die Markise ruckt.
+5. Am Izymo die Taste **PROG 2** kurz drücken.
+6. Die Markise ruckt erneut. Kanal S2 ist gekoppelt.
+
+Danach beide Richtungen testen (Schritt 7).
 
 > [!WARNING]
 > **Koppeln und Entkoppeln sind derselbe Ablauf.** Ist ein Kanal schon gekoppelt, löschst

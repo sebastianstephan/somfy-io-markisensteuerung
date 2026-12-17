@@ -44,10 +44,10 @@ Rückmeldung. Er blinkt deshalb auch, wenn der Motor gar nicht zuhört.
    Leuchten alle drei, ist Mode 4 aktiv. Leuchtet eine der oberen, ist ein Licht-Modus
    aktiv, und der Motor ignoriert die Befehle. Siehe
    [Anleitung, Schritt 2](anleitung.md#2-izymo-auf-mode-3-stellen).
-2. **Erst nach dem Modus die Kopplung prüfen.** Bewegt sich die Markise in Mode 3 immer noch
-   nicht, koppel **PROG 2** (PROG an der Fernbedienung, dann PROG 2 am Izymo) und teste
-   danach sofort beide Richtungen. Reagiert eine Richtung weiterhin nicht, koppel
-   zusätzlich **PROG 1**. Siehe [Anleitung, Schritt 3](anleitung.md#3-izymo-mit-der-markise-koppeln).
+2. **Erst nach dem Modus die Kopplung prüfen.** Es müssen **beide Kanäle** gekoppelt sein,
+   S1 über PROG 1 und S2 über PROG 2. Bewegt sich die Markise in Mode 3 nicht oder nur in
+   eine Richtung, ist meist ein Kanal nicht gekoppelt. Siehe
+   [Anleitung, Schritt 3](anleitung.md#3-izymo-mit-der-markise-koppeln).
 3. **Nur einmal pro Kanal koppeln.** Koppeln und Entkoppeln sind derselbe Ablauf. Wer
    mehrmals hintereinander koppelt, schaltet zwischen gekoppelt und entkoppelt hin und her.
 4. **Reichweite:** Leg den Izymo testweise näher an die Markise, z. B. ans Fenster.
