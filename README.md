@@ -73,8 +73,8 @@ geschlossen ist, und stoppt beim Öffnen.
 ## Schnellstart
 
 ```bash
-git clone https://github.com/sebastianstephan/somfy-Markisensteuerung.git
-cd somfy-Markisensteuerung
+git clone https://github.com/sebastianstephan/somfy-io-markisensteuerung.git
+cd somfy-io-markisensteuerung
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 
