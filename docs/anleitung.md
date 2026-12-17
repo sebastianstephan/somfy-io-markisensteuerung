@@ -42,9 +42,9 @@ Symbol. Welche davon leuchtet, zeigt den Modus:
 1. Die **MODE**-Taste kurz drücken, bis **nur die untere LED** neben ⇅Ⓜ leuchtet.
 2. Loslassen und 2 Sekunden warten. Die LED blinkt dreimal zur Bestätigung.
 
-In Mode 3 bilden die grüne Ader (S1, „runter“) und die gelbe Ader (S2, „hoch“) zusammen
-**einen** Rollladen-Kanal. Die Markise fährt, solange einer der Kontakte geschlossen ist,
-und stoppt, wenn er wieder geöffnet wird.
+In Mode 3 steuert die gelbe Ader (S2) „hoch“ und die grüne Ader (S1) „runter“. Die
+Markise fährt, solange einer der Kontakte geschlossen ist, und stoppt, wenn er wieder
+geöffnet wird.
 
 > [!NOTE]
 > Der Modus betrifft nur den Izymo. Die Somfy-Fernbedienung funkt direkt an den Motor und
@@ -53,20 +53,29 @@ und stoppt, wenn er wieder geöffnet wird.
 ## 3. Izymo mit der Markise koppeln
 
 Gekoppelt wird mit der vorhandenen Fernbedienung. Stell dich dafür in Sichtweite der
-Markise.
+Markise. Stell den Izymo **vorher auf Mode 3** (Schritt 2).
+
+Der Izymo hat zwei Kopplungstasten: **PROG 1** für Kanal S1 (grün) und **PROG 2** für
+Kanal S2 (gelb).
 
 1. Auf der Rückseite der Fernbedienung die **PROG**-Taste drücken, bis die Markise kurz
    ruckt (etwa 2 Sekunden). Dann sofort loslassen.
-2. Am Izymo die Taste **PROG 1** kurz drücken.
-3. Die Markise ruckt erneut. Der Izymo ist gekoppelt.
+2. Am Izymo die Taste **PROG 2** kurz drücken.
+3. Die Markise ruckt erneut. Kanal S2 ist gekoppelt.
+
+Danach beide Richtungen testen (Schritt 7). Reagiert eine Richtung nicht, koppelst du
+zusätzlich **PROG 1** auf dieselbe Weise.
+
+> [!NOTE]
+> Bei meinem Aufbau hat die Markise erst reagiert, nachdem ich **PROG 2** gekoppelt hatte.
+> PROG 1 war zu dem Zeitpunkt vermutlich schon gekoppelt. Ob in Mode 3 beide Kanäle
+> gekoppelt sein müssen oder einer reicht, geht aus der Somfy-Anleitung nicht hervor.
 
 > [!WARNING]
-> **Koppeln und Entkoppeln sind derselbe Ablauf.** Ist der Izymo schon gekoppelt, löschst
-> du ihn damit wieder, und die Markise ruckt dabei genauso. Koppel deshalb nur **einmal**
-> und teste dann (Schritt 7). Reagiert die Markise nicht, führst du den Ablauf genau einmal
-> erneut aus.
-
-**PROG 2 brauchst du nicht.** In Mode 3 gehören beide Adern zum Kanal von PROG 1.
+> **Koppeln und Entkoppeln sind derselbe Ablauf.** Ist ein Kanal schon gekoppelt, löschst
+> du ihn damit wieder, und die Markise ruckt dabei genauso. Koppel jeden Kanal deshalb nur
+> **einmal** und teste dann. Wer mehrmals hintereinander koppelt, schaltet zwischen
+> gekoppelt und entkoppelt hin und her.
 
 ## 4. Verkabeln
 

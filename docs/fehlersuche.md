@@ -45,11 +45,11 @@ Rückmeldung. Er blinkt deshalb auch, wenn der Motor gar nicht zuhört.
    aktiv, und der Motor ignoriert die Befehle. Siehe
    [Anleitung, Schritt 2](anleitung.md#2-izymo-auf-mode-3-stellen).
 2. **Erst nach dem Modus die Kopplung prüfen.** Bewegt sich die Markise in Mode 3 immer noch
-   nicht, koppel **einmal** neu (PROG an der Fernbedienung, dann PROG 1 am Izymo) und teste
-   danach sofort. Koppeln und Entkoppeln sind derselbe Ablauf. Wer mehrmals hintereinander
-   koppelt, schaltet zwischen gekoppelt und entkoppelt hin und her.
-3. **PROG 2 reagiert nicht?** Das ist in Mode 3 normal. Beide Adern gehören zum Kanal von
-   PROG 1.
+   nicht, koppel **PROG 2** (PROG an der Fernbedienung, dann PROG 2 am Izymo) und teste
+   danach sofort beide Richtungen. Reagiert eine Richtung weiterhin nicht, koppel
+   zusätzlich **PROG 1**. Siehe [Anleitung, Schritt 3](anleitung.md#3-izymo-mit-der-markise-koppeln).
+3. **Nur einmal pro Kanal koppeln.** Koppeln und Entkoppeln sind derselbe Ablauf. Wer
+   mehrmals hintereinander koppelt, schaltet zwischen gekoppelt und entkoppelt hin und her.
 4. **Reichweite:** Leg den Izymo testweise näher an die Markise, z. B. ans Fenster.
 5. **Funksystem:** Der Izymo funktioniert nur mit io-Motoren, nicht mit RTS.
 
